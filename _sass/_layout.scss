@@ -1,0 +1,11 @@
+.layout-fixed {
+  @media (min-width: $fixedBreakpoint) {
+    width: $fixedBreakpoint;
+    margin: 0 auto;
+  }
+}
+
+.layout-paddingHorizontal {
+  padding-left: $iiMarginSmall;
+  padding-right: $iiMarginSmall;
+}
